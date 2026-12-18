@@ -11,4 +11,6 @@ AlignConsecutiveAssignments:
   Enabled: true
   AlignCompound: true
 AlignConsecutiveDeclarations: true
-AlignArrayOfStructures: Right
+
+# This option sometimes is buggy.
+#AlignArrayOfStructures: Right

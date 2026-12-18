@@ -16,7 +16,7 @@ DOXYFILE := docs/Doxyfile
 all: format fix lint misra test coverage docs
 
 format:
-	clang-format -style=file:linux_kernel.clang-format -i $(HEADER_FILES) $(SOURCE_FILES) || true
+	clang-format -i $(HEADER_FILES) $(SOURCE_FILES) || true
 
 lint:
 	clang-tidy $(HEADER_FILES)
